@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.wav
+*.srt
+*.json
+dub_output/
+.env
+.DS_Store
+Thumbs.db
